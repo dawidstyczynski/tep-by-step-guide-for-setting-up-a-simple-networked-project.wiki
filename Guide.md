@@ -2,6 +2,7 @@ Welcome to the step-by-step-guide-for-setting-up-a-simple-networked-project!
 First of all you need to install virtual box. Then you need to download ubuntu live server iso. 
 Now what you need to do is to create two VM"s, change the network settings to networkbridge and install the iso on both.
 
+# As First we focus on setting up openssh
 ![](https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-networked-project/blob/master/0.JPG)
 
 **Host**: install openssh-server
@@ -71,3 +72,8 @@ Now what you need to do is to create two VM"s, change the network settings to ne
 **Client**: Connect
 
 ![](https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-networked-project/blob/master/14%20client%20connectede.JPG)
+
+# Now we will set up inspIRCd
+
+**Host**: open ports
+
