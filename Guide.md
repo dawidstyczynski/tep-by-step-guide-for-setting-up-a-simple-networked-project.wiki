@@ -79,7 +79,7 @@ Now what you need to do is to create two VM"s, change the network settings to ne
 
 **Host**: make ssh start automatically upon reboot
 
-https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-networked-project/blob/master/Images1/15%20start%20on%20reboot.JPG
+![](https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-networked-project/blob/master/Images1/15%20start%20on%20reboot.JPG)
 
 **Client**: Connect
 
@@ -100,7 +100,7 @@ https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-net
 
 ![](https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-networked-project/blob/master/Images2/2.5%20open%20config%20files.JPG)
 
-**Host**: edit this sections in the file
+**Host**: edit the server, admin and oper sections in the file
 
 ![](https://github.com/dawidstyczynski/tep-by-step-guide-for-setting-up-a-simple-networked-project/blob/master/Images2/3%20host%20irc%20config.JPG)
 
